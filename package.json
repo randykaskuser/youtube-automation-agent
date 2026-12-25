@@ -24,7 +24,7 @@
     "@google-cloud/local-auth": "^3.0.0",
     "@google/genai": "^2.9.0",
     "@google/generative-ai": "^0.24.1",
-    "axios": "^1.7.0",
+    "axios": "^1.23.0",
     "canvas": "^3.2.3",
     "chalk": "^4.1.2",
     "dotenv": "^16.3.1",
